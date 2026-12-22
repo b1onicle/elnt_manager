@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+superleague/db_dump/
+/.tools/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.idea/
+.vscode/
+.DS_Store
